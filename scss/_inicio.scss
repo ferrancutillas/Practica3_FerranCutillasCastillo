@@ -38,7 +38,7 @@
 
     @media (max-width: 600px) {
         min-height: auto;
-        padding: 24px 16px;
+        padding: 24px 16px 70px; // hueco para el botón de pausa
 
         h1 {
             font-size: 34px;
@@ -53,6 +53,14 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+// Botón para pausar el vídeo y el slider
+.boton-pausa {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    z-index: 1;
 }
 
 .hero-caja {

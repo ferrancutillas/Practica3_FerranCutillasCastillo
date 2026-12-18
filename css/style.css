@@ -11833,7 +11833,7 @@ h2, .h2 {
 @media (max-width: 600px) {
   .hero {
     min-height: auto;
-    padding: 24px 16px;
+    padding: 24px 16px 70px;
   }
   .hero h1, .hero .h1 {
     font-size: 34px;
@@ -11846,6 +11846,13 @@ h2, .h2 {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.boton-pausa {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1;
 }
 
 .hero-caja {
@@ -12043,7 +12050,7 @@ h2, .h2 {
   margin: 12px 0;
   font-size: 12px;
   font-weight: 800;
-  color: #c8642a;
+  color: #a84f1c;
 }
 
 .producto-nombre {
@@ -12503,4 +12510,11 @@ h2, .h2 {
 .btn-group .btn:hover {
   transform: none;
   box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slider-pista,
+  .hero-caja > * {
+    animation: none;
+  }
 }

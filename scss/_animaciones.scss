@@ -154,3 +154,12 @@ $duracion-slider: 20s; // una vuelta completa
     transform: none;
     box-shadow: none;
 }
+
+// ===== 6. REDUCIR MOVIMIENTO =====
+// Sin animaciones si el usuario lo tiene activado en su sistema
+@media (prefers-reduced-motion: reduce) {
+    .slider-pista,
+    .hero-caja > * {
+        animation: none;
+    }
+}
